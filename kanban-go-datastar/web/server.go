@@ -549,6 +549,7 @@ func RunBlocking(setupCtx context.Context, db *toolbelt.Database) error {
 	}()
 
 	log.Printf("Starting server on http://localhost%s", addr)
+	log.Printf("Live reload proxy available on http://localhost:3013 (via Air)")
 
 	if err := http.ListenAndServe(addr, router); err != nil {
 		log.Printf("Error starting server: %v", err)
